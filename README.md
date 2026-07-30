@@ -5,6 +5,11 @@ A machine-learning system that classifies emails as **Phishing** or **Safe** usi
 **Author:** Simran — Indira Gandhi Delhi Technical University for Women (Enrollment No. 196049)
 
 ---
+## Dataset
+
+Download the dataset from Kaggle:
+
+https://www.kaggle.com/datasets/subhajournal/phishingemails/data
 
 ## How to Run
 
